@@ -1,2 +1,2 @@
 # g6-store
-game launcher and release hosting
+Chunked file store.
